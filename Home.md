@@ -1,3 +1,3 @@
 Welcome to the lagomorph wiki!
 
-Overview & Principles
+# [[Some wiki page]]
