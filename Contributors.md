@@ -1,3 +1,3 @@
-Ryan Moore (https://github.com/talkingstove)
+[Ryan Moore](https://github.com/talkingstove) (Concept and code)
 
-Michal Meyers
+[Michal Meyers](https://github.com/mnmeyers) (code)
