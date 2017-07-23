@@ -14,7 +14,7 @@ Lagomorph will offer an "App" class for creation of single-page apps (providing 
 
 ### XHTML-based
 
-Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as a problem needs to be fixed. Lagomorph uses completely normal, unexciting, standards-compliant XHTML. 
+Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as a problem that needs to be fixed. Lagomorph uses completely normal, unexciting, standards-compliant XHTML. 
 
 A simple example:
 
