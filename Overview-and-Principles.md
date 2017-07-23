@@ -57,6 +57,10 @@ A common problem in modern SaaS is multi-tenancy: Companies have many customers,
 Lagomorph uses JSON configuration to address this issue. Every component will be have "coded-in" parameters expressed in JSON (either directly in HTML or referenced from a file). However, every parameter will be subject to being overridden by a per-customer overrides JSON file. The universality of JSON as a data format means data can be stored, delivered via AJAX, and even compiled to other programming languages as needed.
 
 ### Offline-friendly
+As we move towards "software in a browser" and away from "web pages," users will more and more often want to use the software in the absence of an internet connection. Additionally, mobile connections may be unreliable or expensive. Lagomorph server calls will be configurable to be cacheable on the user's device, either as a first resort or a fallback in the event of failed call. Optionally, a component, could call a different endpoint to see if data has changed, before making an unnecessary call for data identical to that which is already cached.
+
+As above, all of this logic will be encapsulated in base component code, configurable via JSON. and abstracted from the end user so it can be as simple as choosing options off a menu.
 
 ### CMS compatible
+As noted above, the eventual goal is for Lagomorph to include a CMS for easy page editing by non-technical end users. This will take advantage of the natural parseability of semantic HTML. Any html element with class="lagomorph-block" will  be and editable block in the CMS interface. This will allow organization of related content, as well as enabling only certain areas of the page to be editable by certain users.
 
