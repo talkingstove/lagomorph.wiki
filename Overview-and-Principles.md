@@ -14,7 +14,9 @@ Lagomorph will offer an "App" class for creation of single-page apps (providing 
 
 ### XHTML-based
 
-Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as a problem needs to be fixed. Lagomorph uses completely normal, unexciting, standards-compliant XHTML.
+Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as a problem needs to be fixed. Lagomorph uses completely normal, unexciting, standards-compliant XHTML. 
+
+A simple example:
 
 `<div class="lagomorph-block">
 
@@ -24,6 +26,13 @@ Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as 
 	</div>
 
 </div>`
+
+Lagomorph "scans" the page and substitutes a component's template into the given space and creates a linked class. But until then, it's just HTML. Why?
+
+1. HTML was designed to be a semantic description of what's on a page, and browsers were built to interpret it. A valid semantic layout allows screenreaders and other similar technologies that "crawl" pages to work as intended. 
+2. The user can see a complete page before any javascript has loaded. Components can have a loading state using only html and css.
+3. There are already many many good ways to parse valid XHTML. Thus, right out of the box, a Lagomorph page is very friendly to add-on applications such as a CMS, generated documentation, and browser automation test.
+4. Today's hot framework is next year's embarrassing legacy code. Technologies change, but web browsers will probably never stop reading standards-compliant XHTML. You can integrate other technologies or abandon Lagomorph altogether without a massive re-write.
 
 ### Backend-agnostic/"Software first"
 
