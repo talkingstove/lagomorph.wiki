@@ -14,6 +14,17 @@ Lagomorph will offer an "App" class for creation of single-page apps (providing 
 
 ### XHTML-based
 
+Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as a problem needs to be fixed. Lagomorph uses completely normal, unexciting, standards-compliant XHTML.
+
+`<div class="lagomorph-block">
+
+	<div data-lagomorph-component="{
+           "type": "list"
+	}">
+	</div>
+
+</div>`
+
 ### Backend-agnostic/"Software first"
 
 ### Stackable components
