@@ -18,14 +18,14 @@ Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as 
 
 A simple example:
 
-`
-<div class="lagomorph-block">
-	<div data-lagomorph-component="{
-           "type": "list"
-	}">
-	</div>
-</div>
-`
+
+`<div class="lagomorph-block">`
+	`<div data-lagomorph-component="{`
+           `"type": "list"`
+	`}">`
+	`</div>`
+`</div>`
+
 
 Lagomorph "scans" the page and substitutes a component's template into the given space and creates a linked class. But until then, it's just HTML. Why?
 
