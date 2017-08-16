@@ -66,5 +66,5 @@ As we move towards "software in a browser" and away from "web pages," users will
 As above, all of this logic will be encapsulated in base component code, configurable via JSON. and abstracted from the end user so it can be as simple as choosing options off a menu.
 
 ### CMS compatible
-As noted above, the eventual goal is for Lagomorph to include a CMS for easy page editing by non-technical end users. This will take advantage of the natural parseability of semantic HTML. Any html element with class="lagomorph-block" will  be and editable block in the CMS interface. This will allow organization of related content, as well as enabling only certain areas of the page to be editable by certain users.
+As noted above, the eventual goal is for Lagomorph to include a CMS for easy page editing by non-technical end users. This will take advantage of the natural parseability of semantic HTML, as well as the ease of converting user-defined JSON objects into lists of "safe" options which a non-technical end user can use a GUI to select.
 
