@@ -6,6 +6,10 @@ Lagomorph is not intended to be a replacement or competitor for React, Angular, 
 
 ## Principles
 
+### Bottom up, not top down
+
+Traditional "website" development involved creating a server-side app, which compiled and delivered mostly static html pages. Lagomorph aims to reverse this concept: The app is on the client, we think about it first. The backend provides it an API. This is critical because decisions that are seemingly "frontend" make a vast difference in performance on the backend and for the app as a whole. A crucial example: Delivering i18n keys from a microservice and caching them on the client machine can completely eliminate the very costly step of compiling templates or "pages" on the server!
+
 ### Use what you want/need
 
 Most frontend frameworks aim to create a holistic product that does everything for the developer. Apps can be said to be built "in Angular" or "in React;" interviewers will ask developers if they "know React" as if it was a language.
