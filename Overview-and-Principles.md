@@ -52,7 +52,7 @@ Since components use generic param names, they are stackable. For example, a Use
 ### Multi-tenant friendly
 A common problem in modern SaaS is multi-tenancy: Companies have many customers, each customer has unique configuration requirements, but the company cannot and should not deploy different code for each new customer.
 
-Lagomorph uses JSON configuration to address this issue. Every component will be have "coded-in" parameters expressed in JSON (either directly in HTML or referenced from a file). However, every parameter will be subject to being overridden by a per-customer overrides JSON file. The universality of JSON as a data format means data can be stored, delivered via AJAX, and even compiled to other programming languages as needed.
+Lagomorph uses JSON configuration to address this issue. Every component will have "coded-in" parameters expressed in JSON (either directly in HTML or referenced from a file). However, every parameter will be subject to being overridden by a per-customer overrides JSON file. The universality of JSON as a data format means data can be stored, delivered via AJAX, and even compiled to other programming languages as needed.
 
 ### Offline-friendly
 As we move towards "software in a browser" and away from "web pages," users will more and more often want to use the software in the absence of an internet connection. Additionally, mobile connections may be unreliable or expensive. Lagomorph server calls will be configurable to be cacheable on the user's device, either as a first resort or a fallback in the event of failed call. Optionally, a component, could call a different endpoint to see if data has changed, before making an unnecessary call for data identical to that which is already cached.
