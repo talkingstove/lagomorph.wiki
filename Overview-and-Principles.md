@@ -59,7 +59,7 @@ Lagomorph will use JSON configuration to address this issue. Every component wil
 ### Offline-friendly
 As we move towards "software in a browser" and away from "web pages," users will more and more often want to use the software in the absence of an internet connection. Additionally, mobile connections may be unreliable or expensive. Lagomorph server calls will be configurable to be cacheable on the user's device, either as a first resort or a fallback in the event of failed call. Optionally, a component, could call a different endpoint to see if data has changed, before making an unnecessary call for data identical to that which is already cached.
 
-As above, all of this logic will be encapsulated in base component code, configurable via JSON. and abstracted from the end user so it can be as simple as choosing options off a menu.
+As above, all of this logic will be encapsulated in base component code, configurable via JSON, and abstracted from the end user, so it can be as simple as choosing options off a menu.
 
 ### CMS compatible
 As noted above, the eventual goal is for Lagomorph to include a CMS for easy page editing by non-technical end users. This will take advantage of the natural parseability of semantic HTML, as well as the ease of converting user-defined JSON objects into lists of "safe" options which a non-technical end user can use a GUI to select.
