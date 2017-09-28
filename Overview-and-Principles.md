@@ -16,7 +16,7 @@ Traditional "website" development involved creating a server-side app, which com
 
 Most frontend frameworks aim to create a holistic product that does everything for the developer. Apps can be said to be built "in Angular" or "in React;" interviewers will ask developers if they "know React" as if it was a language.
 
-Lagomorph will offer an "App" class for creation of single-page apps (providing router, event bus, etc), but in general developers will be free to use as much or as a little as they want: to build a complete app, or as minimally as using one component on one in a set of diverse web pages.
+Lagomorph will offer creation of single-page apps (providing router, event bus, etc), but in general developers will be free to use as much or as a little as they want: to build a complete app, or as minimally as using one component on one in a set of diverse web pages.
 
 ### HTML-based
 
