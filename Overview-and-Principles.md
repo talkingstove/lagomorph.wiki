@@ -4,7 +4,7 @@ I (Ryan Moore) have been working as a software engineer since the late 1990s, wi
 
 **The ultimate goal is to completely eliminate the need for monolithic web apps**. Lagomorph will need only static assets and microservices. Pages will be static HTML. Javascript will do the work on the client, microservices will provide the API, and you simply won't need a central web app anymore. Serve your content from your own servers, from Amazon, from anywhere! No more DDOS because there's no central point to attack. As software grows to enterprise scale, hosting costs and deployment headaches associated with monoliths... won't.
 
-Lagomorph is not intended to be a replacement or competitor for React, Angular, Backbone, or [insert trendy framework yet to be created]. "Frontend" and "Backend" are no longer distinct, because the work you do on the client determines the work you need (or don't need) to do on the server. **You can use any language and DB (or mix of languages and DBs) for your microservices, but Lagomorph will be a framework that optimizes performance and ease of development across the stack.**
+"Frontend" and "Backend" are no longer distinct, because the work you do on the client machine determines the work you need (or don't need) to do on the server. **You can use any language and DB (or mix of languages and DBs) for your microservices, but Lagomorph will be a framework that optimizes performance and ease of development across the stack.**
 
 ## Principles
 
