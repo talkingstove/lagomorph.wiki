@@ -2,7 +2,9 @@
 
 I (Ryan Moore) have been working as a software engineer since the late 1990s, with my focus usually on the frontend. I've watched the evolution from simple web pages (compiled on the server and delivered to the client as almost totally static HTML) to software running in the client's browser, with the backend serving mostly as a data store and to expose an API.
 
-Lagomorph is not intended to be a replacement or competitor for React, Angular, Backbone, or [insert trendy framework yet to be created]. The idea is to address some of the major problems I've seen repeatedly in almost 20 years as a front-end developer and architect, and to anticipate some of the new challenges front-end frameworks will face as SaaS continues to evolve, using the principles listed below.
+**The ultimate goal is to completely eliminate the need for monolithic web apps**. Lagomorph will need only static assets and microservices. Pages will be static HTML. Javascript will do the work on the client, microservices will provide the API, and you simply won't need a central web app anymore. Serve your content from your own servers, from Amazon, from anywhere! No more DDOS because there's no central point to attack. As software grows to enterprise scale, hosting costs and deployment headaches associated with monoliths... won't.
+
+Lagomorph is not intended to be a replacement or competitor for React, Angular, Backbone, or [insert trendy framework yet to be created]. "Frontend" and "Backend" are no longer distinct, because the work you do on the client determines the work you need (or don't need) to do on the server. **You can use any language and DB (or mix of languages and DBs) for your microservices, but Lagomorph will be a framework that optimizes performance and ease of development across the stack.**
 
 ## Principles
 
@@ -22,7 +24,7 @@ Most frameworks introduce their own layout syntax (JSX, etc.) They view HTML as 
 
 A simple example:
 
-`<div data-lagomorph-component="{"type": "list"}"></div>`
+`<div data-lagomorph-component='{"type": "list"}'></div>`
 
 
 Lagomorph "scans" the page and substitutes a component's template into the given space and creates a linked class. But until then, it's just HTML. Why?
@@ -52,7 +54,7 @@ Since components use generic param names, they are stackable. For example, a Use
 ### Multi-tenant friendly
 A common problem in modern SaaS is multi-tenancy: Companies have many customers, each customer has unique configuration requirements, but the company cannot and should not deploy different code for each new customer.
 
-Lagomorph uses JSON configuration to address this issue. Every component will have "coded-in" parameters expressed in JSON (either directly in HTML or referenced from a file). However, every parameter will be subject to being overridden by a per-customer overrides JSON file. The universality of JSON as a data format means data can be stored, delivered via AJAX, and even compiled to other programming languages as needed.
+Lagomorph will use JSON configuration to address this issue. Every component will have "coded-in" parameters expressed in JSON (either directly in HTML or referenced from a file). However, every parameter will be subject to being overridden by a per-customer overrides JSON file. The universality of JSON as a data format means data can be stored, delivered via AJAX, and even compiled to other programming languages as needed.
 
 ### Offline-friendly
 As we move towards "software in a browser" and away from "web pages," users will more and more often want to use the software in the absence of an internet connection. Additionally, mobile connections may be unreliable or expensive. Lagomorph server calls will be configurable to be cacheable on the user's device, either as a first resort or a fallback in the event of failed call. Optionally, a component, could call a different endpoint to see if data has changed, before making an unnecessary call for data identical to that which is already cached.
